@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOOM</title>
+</head>
+<body style="background-color: rgb(159, 138, 106);">
+    <ul class="language">
+        <li>Java Script</li>
+    </ul>
+    
+</body>
+
+<script>
+    function addLanguage(langName) {
+      const li =  document.createElement("li")
+      li.innerHTML = `${langName}`
+      document.querySelector('.language').appendChild(li)
+    }
+    addLanguage("python")
+    addLanguage("typescript")
+
+
+   function addOPtiLang(langName) {
+     const listItem = document.createElement("li");
+     listItem.appendChild(document.createTextNode(langName));
+    document.querySelector (".language").appendChild(listItem)
+   }
+addOPtiLang("java")
+
+// Edit
+ const secLand = document.querySelector("li:nth-child(2)")
+//  secLand.innerHTML = "Laura"
+const newLi = document.createElement ("li")
+newLi.textContent = "C++"
+secLand.replaceWith(newLi)
+
+ const filang = document.querySelector('li:first-child')
+ filang.outerHTML = '<li>TypeScript</li>'
+
+
+
+//  REMOVE
+
+const lastLang = document.querySelector("li:last-child")
+lastLang.remove()
+
+</script>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asynce Project</title>
+</head>
+<body>
+    <h1>Start should change the Background Color every second</h1>
+    <button id="start"> START</button>
+    <button id="stop">STOP</button>
+
+    <script>
+        // genate a random color 
+        const random = function () {
+            let hex = "0123456789ABCDEF"
+            let color = "#"
+            for(let i = 0; i < 6; i++){
+                color += hex [Math.floor(Math.random()* 16)]
+             
+            }
+               return color;
+        };
+let interValid ;
+         const startchangingColor = function(){
+           if(!interValid){
+            interValid = setInterval(changeBackgroundColor,1000);
+
+           }
+            function changeBackgroundColor() {
+                  document.body.style.backgroundColor = random();
+            }
+          
+         } 
+         
+         const stopChangingColor = function(){
+            clearInterval(interValid);
+            interValid = null;
+         }
+
+         
+
+document.getElementById('start').addEventListener("click",
+    startchangingColor
+ );
+ 
+      document.getElementById('stop').addEventListener('click', stopChangingColor)
+    </script>
+</body>
+</html>

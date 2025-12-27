@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+.button{
+    display:inline-block;
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    
+   margin: 10px;
+    
+}
+
+#grey {
+    background-color: gray;
+}
+#White {
+    background-color: white;
+}
+    #blue {
+        background-color: blue;
+    }
+
+    #yellow {
+        background-color: yellow;
+    }

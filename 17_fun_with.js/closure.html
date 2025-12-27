@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Closure</title>
+</head>
+<body bgcolor="313131">
+    <button id="orange">Orange</button>
+    <button id="green">Green</button>
+    
+</body>
+
+<script>
+//     function outer() {
+//   let name = "Mozilla"; 
+//  
+;
+    
+//   }
+//   innerOne();
+//   innerTwo();
+// }
+// outer();
+
+//  function makeFunc() {
+//   const name = "Mozilla";
+//   function displayName() {
+//     console.log(name);
+//   }
+//   return displayName;
+// }
+
+// const myFunc = makeFunc();
+// myFunc();
+
+
+// document.getElementById('orange').onclick = function(){
+//     document.body.style.backgroundColor = 'orange'
+// }
+// document.getElementById('green').onclick = function(){
+//     document.body.style.backgroundColor = 'green'
+    
+// }
+
+function clickH(Rang) {
+    
+    return function(){
+        document.body.style.backgroundColor = 'Rang'
+    }
+}
+
+document.getElementById('orange').onclick = function(){
+    document.body.style.backgroundColor = 'orange'
+}
+document.getElementById('green').onclick = function(){
+    document.body.style.backgroundColor = 'green'
+}
+
+</script>
+ 
+</html>

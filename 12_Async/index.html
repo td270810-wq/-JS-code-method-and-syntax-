@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chai aur Code</h1>
+    <button id="button">STOP</button>
+</body>
+<script>
+    // const sayMyName = function(){ 
+    //     // console.log("Tanmoy");
+
+    // }
+     const changeText = function(){
+        document.querySelector('h1').
+        innerHTML = "It's very good day for me"
+     }
+
+       const RoKo = setTimeout(changeText,2000);
+
+       document.querySelector('#button').addEventListener('click', function(){
+        clearTimeout(RoKo);
+        console.log("RoKo");
+        
+       })
+    
+   
+</script>
+</html>

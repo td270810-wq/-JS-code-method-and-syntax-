@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Chai aur Code</h1>
+    <button id="start">START</button>
+    <button id="stop">STOP</button>
+
+    <script>
+        const stopbtn =  document.getElementById('stop')
+   let td = 0 ;
+   
+   function name(str) {
+    str = "tanmoy"
+    console.log(str,Date.now())
+   }
+
+    //  let date = Date.now()
+
+   document.getElementById('start').addEventListener("click", () => {
+    if (!td) {
+       td = setInterval(name,1000); 
+    }
+   })
+
+  
+        stopbtn.addEventListener("click", () => {
+          
+            clearInterval(td)
+                 td = 0;
+        })
+
+
+    </script>
+</body>
+</html>
